@@ -1,0 +1,75 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/************ fonts ***********/
+@font-face {
+  font-family: "archivosemibold";
+  src: url("fonts/archivo-variablefont_wdthwght-webfont.woff2") format("woff2"),
+    url("fonts/archivo-variablefont_wdthwght-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+header {
+  background-color: white;
+}
+
+/************ style text ***********/
+
+h1 {
+  font-family: "Krona One", sans-serif;
+  font-weight: 800;
+  text-align: left;
+  margin-bottom: 1rem;
+  color: rgb(48, 62, 23);
+}
+h2 {
+  font-family: "archivosemibold";
+  margin-top: 1.5rem;
+}
+h3 {
+  font-family: "archivosemibold";
+  text-align: center;
+  color: rgba(0, 0, 0, 0.629);
+}
+dt {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+dd {
+  margin-bottom: 0.7rem;
+}
+p {
+  font-size: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-block: 0.9rem;
+}
+a {
+  color: rgb(200, 34, 207);
+  font-weight: 500;
+  font-size: medium;
+}
+main {
+  padding: 18px;
+  max-width: 1250px;
+  width: 100%;
+  margin: 0 auto;
+  background-color: white;
+  background-color: white;
+}
+
+footer {
+  font-family: "archivosemibold";
+  font-weight: 600;
+  font-style: normal;
+  background-color: white;
+}
